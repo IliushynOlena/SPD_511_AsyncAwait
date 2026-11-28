@@ -26,13 +26,14 @@ namespace SPD_511_AsyncAwait
         private async void Button_Click(object sender, RoutedEventArgs e)
         {
             //Freeze
-            //int value = RandomValue();
-            // list.Items.Add(value);
+          //int value = RandomValue();
+           // list.Items.Add(value);
 
             //Task<int> task = Task.Run(RandomValue);
             //task.Wait();//freeze
             //list.Items.Add(task.Result);//freeze
             //.........
+
             //async - allow method use await keyword
             //await - wait task without freeze
             //.......
